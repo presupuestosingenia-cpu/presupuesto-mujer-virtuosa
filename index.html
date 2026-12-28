@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<script>/* aplica el tema guardado ANTES de pintar, para que no parpadee */
+try{var t=localStorage.getItem('ingenia-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<script>/* pide el presupuesto YA, en paralelo con el resto de la página */
+(function(){try{var E='https://script.google.com/macros/s/AKfycbwDVP0rIlyzmd8LmrDXeFLXrOLtSvqQbqqSwm7gOoIBqhIhlChOGV5ZlHGlG-RP2BoC/exec',F='1ZexoKJO-XJIGASo-TWnFM6Vv2NwiKxQ9';
+window.__cfgP=fetch(E+(E.indexOf('?')<0?'?':'&')+'id='+encodeURIComponent(F),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('http');return r.json()});
+window.__cfgP.catch(function(){});}catch(e){}})();</script>
+<title>Presupuesto de iNGENIA para Mujer Virtuosa</title>
+<meta name="description" content="Presupuesto de iNGENIA para Mujer Virtuosa. Mirá las soluciones y la inversión.">
+<meta property="og:title" content="Presupuesto de iNGENIA para Mujer Virtuosa">
+<meta property="og:description" content="Mirá las soluciones y la inversión.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iNGENIA">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://presupuestosingenia-cpu.github.io/presupuesto-mujer-virtuosa/">
+<meta property="og:image" content="https://presupuestosingenia-cpu.github.io/presupuesto-mujer-virtuosa/og-ingenia-v2.jpg">
+<meta property="og:image:secure_url" content="https://presupuestosingenia-cpu.github.io/presupuesto-mujer-virtuosa/og-ingenia-v2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Tu sistema iNGENIA llegó: ordená tu negocio y escalá tus ventas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Presupuesto de iNGENIA para Mujer Virtuosa">
+<meta name="twitter:image" content="https://presupuestosingenia-cpu.github.io/presupuesto-mujer-virtuosa/og-ingenia-v2.jpg">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2563EB">
+<link rel="icon" type="image/png" href="icon-32.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="presupuesto.css">
+<style>
+@media (min-width: 52rem){ .plan-grid{ grid-template-columns: repeat(var(--cols, 3), 1fr); } }
+.sol-grid.uno{ grid-template-columns: 1fr; }
+.plan-grid.uno{ max-width: 30rem; margin-left: auto; margin-right: auto; }
+.sol-head{ display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .8rem; min-height: 2.6rem; margin-bottom: .5rem; }
+.sol-head .sol-num{ margin: 0; }
+.chip-et{ display: inline-block; width: fit-content; margin: 0; padding: .28rem .7rem; border-radius: 999px; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--blue); box-shadow: inset 0 0 0 1px currentColor; }
+[hidden]{ display: none !important; }
+#estado{ margin: 2rem 0 0; text-align: center; color: var(--ink-dim); font-weight: 500; }
+#estado a{ margin-top: 1rem; }
+/* servicios opcionales (Community Management) */
+.com{margin:2.4rem 0 0}
+.com h3{font-size:1.35rem;margin:0 0 .4rem}
+.com-sub{color:var(--ink-dim);font-size:1.02rem;margin:0 0 1.1rem;max-width:44rem}
+.com-grid{display:grid;gap:1rem}
+@media (min-width:52rem){.com-grid.dos{grid-template-columns:1fr 1fr}}
+.com-card{display:flex;flex-direction:column;gap:.7rem;text-align:left;padding:1.35rem;border-radius:var(--radius-card);border:1.5px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;font-size:1.02rem;line-height:1.5;cursor:pointer;width:100%;transition:border-color .2s,box-shadow .2s,opacity .2s}
+.com-card[aria-pressed="true"]{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.com-card[aria-disabled="true"]{opacity:.6;cursor:not-allowed}
+.com-top{display:flex;align-items:flex-start;gap:.8rem}
+.com-box{flex:none;width:1.7rem;height:1.7rem;border-radius:.45rem;border:2px solid var(--border);display:grid;place-items:center;margin-top:.1rem}
+.com-card[aria-pressed="true"] .com-box{background:var(--blue);border-color:var(--blue)}
+.com-card[aria-pressed="true"] .com-box::after{content:"";width:.45rem;height:.8rem;border:solid #fff;border-width:0 .2rem .2rem 0;transform:rotate(45deg) translate(-1px,-1px)}
+.com-name{font-weight:700;font-size:1.15rem;line-height:1.3}
+.com-price{display:block;font-weight:700;color:var(--blue);font-size:1.15rem;margin-top:.2rem}
+.com-price small{font-weight:500;color:var(--ink-dim);font-size:.95rem}
+.com-card ul{margin:.1rem 0 0;padding-left:1.2rem;color:var(--ink-dim)}
+.com-card li{margin:.25rem 0}
+.com-nota{font-size:.95rem;color:var(--ink-dim);margin:0}
+.com-card[aria-pressed="true"] .com-ask{display:none}
+.com-ask{font-weight:700;color:var(--blue);font-size:.98rem}
+.com-aviso{margin:.9rem 0 0;font-size:.95rem;color:var(--ink-dim)}
+/* adaptativo: aprovecha el ancho de cualquier pantalla */
+body .shell{max-width:min(96vw,92rem)}
+body .section-head{max-width:min(100%,60rem)}
+body .sol-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+body .sol-grid.uno{grid-template-columns:1fr;max-width:48rem}
+body .plan-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+body .plan-grid.uno{max-width:32rem}
+body .total{max-width:none}
+body .feature-list{max-width:none}
+.sol-opc{border-style:dashed}
+.sol-aviso{margin:2.2rem 0 0;padding:1.05rem 1.15rem;border-radius:1rem;background:rgba(249,115,22,.13);border:1.5px solid var(--orange,#f97316);display:grid;gap:.4rem}
+.sol-aviso-t{font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange,#f97316)}
+.sol-aviso-x{color:var(--ink);font-weight:600;font-size:1.04rem;line-height:1.5}
+.sol-pie{font-size:.84rem!important;line-height:1.5;color:var(--ink-dim)!important;opacity:.9}
+.com-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+@media (min-width:52rem){.com-grid.dos{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}}
+.t-lines{margin:1rem 0 0;padding:1rem 0 0;border-top:1px solid var(--border);display:grid;gap:.5rem;font-size:1.02rem}
+.t-line{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.t-line b{font-weight:700}
+.t-line span:last-child{font-weight:600;white-space:nowrap}
+.t-line.sub{color:var(--ink-dim);font-size:.95rem}
+/* servicios con precio a la vista */
+.sol-precio{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin:.9rem 0 1.1rem;padding:1rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.sol-precio .pv{display:grid;gap:.15rem}
+.sol-precio .pv b{font-size:clamp(1.7rem,2.2vw,2.2rem);line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.sol-precio .pv span{font-size:.92rem;color:var(--ink-dim)}
+.sol-cierre{margin:2.2rem 0 0;display:grid;gap:1.1rem}
+.sol-nota{margin:0;font-size:1.08rem;line-height:1.55;color:var(--ink)}
+.sol-eco{margin:0;padding:1rem 1.2rem;border-radius:1rem;border:1.5px solid var(--blue);background:rgba(37,99,235,.08);font-size:1.02rem;line-height:1.5}
+/* cambio día/noche con revelado circular desde el botón (misma animación que HOGAR) */
+::view-transition-old(root),::view-transition-new(root){ animation: none; mix-blend-mode: normal; }
+::view-transition-new(root){ z-index: 2; }
+html.theme-fade, html.theme-fade *{ transition: background-color .45s ease, border-color .45s ease, color .3s ease, fill .45s ease !important; }
+.theme-toggle svg{ transition: transform .5s cubic-bezier(.34,1.56,.64,1); }
+.theme-toggle.swap svg{ animation: themeswap .65s cubic-bezier(.34,1.56,.64,1); }
+@keyframes themeswap{ from{ transform: rotate(-120deg) scale(.3); opacity: 0; } }
+</style>
+</head>
+<body>
+
+<div class="atmo" aria-hidden="true">
+  <div class="atmo-blob atmo-b1"></div>
+  <div class="atmo-blob atmo-b2"></div>
+  <div class="atmo-blob atmo-b3"></div>
+  <div class="atmo-blob atmo-b4"></div>
+  <div class="atmo-blob atmo-b5"></div>
+</div>
+
+<header class="site glass">
+  <div class="shell site-nav">
+    <a class="brand" href="#inicio">
+      <img src="logo-header.png" alt="">
+      <span class="wordmark"><span class="wm-light">iNGEN</span><span class="wm-bold">IA</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#soluciones">Soluciones</a>
+      <a href="#inversion" id="nav-inv">Inversión</a>
+      <a href="#por-que">Por qué iNGENIA</a>
+    </nav>
+    <div class="nav-right">
+      <a class="ig-link" href="https://www.instagram.com/ingenia.sf" target="_blank" rel="noopener" aria-label="Instagram de INGENIA">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar a modo nocturno">
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <a class="btn" data-wa="fede" href="https://wa.me/5493425969853">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="shell hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow hero-anim"><span class="dot"></span><span id="fecha">Santa Fe, Argentina</span></span>
+      <p class="hero-question small hero-anim hd0">Presupuesto de <span class="wm-light">iNGEN</span><span class="wm-bold">IA</span></p>
+      <h1 class="hero-anim hd1"><span class="gradient-text name-accent">para <span id="cliente">Mujer Virtuosa</span>.</span></h1>
+      <p class="hero-tag hero-anim hd2">Ordená tu negocio. Escalá tus ventas.</p>
+      <p class="lede hero-anim hd2">Soluciones digitales para vender online y centralizar la gestión de tu empresa desde un mismo lugar.</p>
+      <div class="cta-row hero-anim hd3">
+        <a class="btn btn-lg" id="hero-inv" href="#inversion">Ver la inversión</a>
+        <a class="btn btn-outline btn-lg" id="hero-sol" href="#soluciones">Ver qué incluye ↓</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="logo-glow" aria-hidden="true"></div>
+      <div class="hero-gallery">
+        <div class="g-cell g-large tilt-3d slide-in-left">
+          <video class="g-media" autoplay muted loop playsinline preload="metadata" poster="producto-video-1-poster.jpg">
+            <source src="producto-video-1.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="g-cell g-top tilt-3d slide-in-right">
+          <img class="g-media" src="producto-foto-1.jpg" alt="Panel de gestión de INGENIA" loading="lazy" decoding="async">
+        </div>
+        <div class="g-cell g-bottom tilt-3d slide-in-right gd2">
+          <video class="g-media" autoplay muted loop playsinline preload="metadata" poster="producto-video-2-poster.jpg">
+            <source src="producto-video-2.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="soluciones">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2 id="sol-titulo">Tus soluciones.</h2>
+      <p id="sol-sub">Cada una funciona por sí sola. Juntas, se conectan entre sí y vos manejás todo desde un único lugar.</p>
+    </div>
+    <p id="estado" role="status">Cargando tu presupuesto…</p>
+    <div class="sol-grid" id="sol-grid" hidden></div>
+    <div class="sol-cierre reveal" id="sol-cierre" hidden>
+      <p class="sol-nota" id="sol-nota"></p>
+      <div class="cta-row">
+        <a class="btn btn-lg" data-wa="fede" href="https://wa.me/5493425969853">WhatsApp con Fede</a>
+        <a class="btn btn-lg btn-ig" data-wa="flor" href="https://wa.me/5493424497718">WhatsApp con Flor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="inversion" hidden>
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>Tu inversión.</h2>
+      <p id="inv-sub">Tocá una opción para ver cuánto sería.</p>
+    </div>
+
+    <div class="plan-grid" id="plan-grid" role="group" aria-label="Elegí una opción"></div>
+
+    <div class="com reveal" id="com" hidden>
+      <h3>Servicios opcionales</h3>
+      <p class="com-sub">Si querés, sumalos a tu opción. Tocá el que te interese y mirá cómo cambia el total. El detalle de cada uno está arriba, en Tus soluciones.</p>
+      <div class="com-grid" id="com-grid"></div>
+      <p class="com-aviso">El Community Management se paga por mes, aparte del sistema, y se suma al total con su precio completo.</p>
+    </div>
+
+    <div class="total glass reveal" aria-live="polite">
+      <span class="total-label">Tu opción</span>
+      <p class="total-name" id="t-name"></p>
+      <div class="total-cols">
+        <div class="total-col"><small>Implementación</small><span class="big" id="t-impl">$0</span></div>
+        <div class="total-col"><small>Suscripción mensual</small><span class="big"><span id="t-mes">$0</span><span class="per"> /mes</span></span></div>
+      </div>
+      <p class="total-incl" id="t-incl"></p>
+      <p class="saving" id="t-save" hidden></p>
+      <p class="total-incl" id="t-com" hidden></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="por-que">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>¿Por qué trabajar con iNGENIA?</h2>
+      <p>Seis razones concretas, sin letra chica.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why glass tilt-3d reveal"><span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><h3>Somos de Santa Fe</h3><p>Entendemos el mercado local y estamos cerca cuando nos necesites.</p></div>
+      <div class="why glass tilt-3d reveal"><span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5Z"/></svg></span><h3>Sistema hecho a medida</h3><p>No usamos soluciones genéricas, todo se configura según tu negocio.</p></div>
+      <div class="why glass tilt-3d reveal"><span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></span><h3>Todo centralizado</h3><p>Productos, ventas, pedidos y clientes gestionados desde un mismo ecosistema.</p></div>
+      <div class="why glass tilt-3d reveal"><span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></span><h3>Implementación rápida</h3><p>En pocos días tu sistema puede estar funcionando.</p></div>
+      <div class="why glass tilt-3d reveal"><span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span><h3>Acompañamiento continuo</h3><p>No desaparecemos después de la entrega: estamos disponibles para ajustes y mejoras.</p></div>
+      <div class="why glass tilt-3d reveal"><span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>Sin contratos largos</h3><p>Modalidad mensual, sin permanencia mínima.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="closing reveal">
+      <h2>¿Avanzamos?</h2>
+      <p>Escribinos y coordinamos el próximo paso. En pocos días podés estar funcionando.</p>
+      <div class="cta-links">
+        <a class="btn btn-lg" data-wa="fede" href="https://wa.me/5493425969853">WhatsApp con Fede</a>
+        <a class="btn btn-lg btn-ig" data-wa="flor" href="https://wa.me/5493424497718">WhatsApp con Flor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="shell footer-row">
+    <div>
+      <div class="footer-brand"><img src="logo-header.png" alt=""><span class="wordmark"><span class="wm-light">iNGEN</span><span class="wm-bold">IA</span></span></div>
+      <p class="footer-tagline">Santa Fe, Argentina · Fede: 342-5969853 · Flor: 342-4497718</p>
+    </div>
+    <div class="footer-links">
+      <a class="ig-link" href="https://www.instagram.com/ingenia.sf" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+<script>
+(function(){
+  /* Este archivo no cambia nunca: los servicios, precios, links y clave se leen
+     de la configuración que publica iNGENIA. Si la demo está oculta, los links
+     y la clave ni siquiera llegan a esta página. */
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwDVP0rIlyzmd8LmrDXeFLXrOLtSvqQbqqSwm7gOoIBqhIhlChOGV5ZlHGlG-RP2BoC/exec';
+  var FOLDER   = '1ZexoKJO-XJIGASo-TWnFM6Vv2NwiKxQ9';
+  var SNAP     = {"v":1,"cliente":"Mujer Virtuosa","servicios":[{"id":"web","nombre":"Web Premium + Tienda Online","resumen":"Tu negocio, convertido en una experiencia digital profesional. Desarrollamos una página web personalizada con la identidad visual de tu marca, pensada para mostrar tus productos y facilitar las compras desde cualquier dispositivo.","subtitulo":"Incluye","estilo":"lista","items":["Diseño personalizado según la identidad de tu marca","Catálogo de productos y categorías","Carrito de compras","Gestión de precios, imágenes y disponibilidad","Diseño adaptable a celular, tablet y computadora","Integración con el sistema de gestión"],"cierre":"","incl":"Página web personalizada con tu marca, catálogo de productos y categorías, carrito de compras, gestión de precios, imágenes y disponibilidad, y diseño adaptable a todos los dispositivos.","impl":0,"mes":50000}]}; /* copia para mostrar al instante; la demo nunca va acá */
+  var NUMS = { fede: '5493425969853', flor: '5493424497718' };
+  var cliente = document.getElementById('cliente').textContent;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fmt = function(n){ return '$' + Math.round(n).toLocaleString('es-AR'); };
+  var $ = function(id){ return document.getElementById(id); };
+  var NUMEROS = ['', 'Una solución.', 'Dos soluciones. Un mismo ecosistema.', 'Tres soluciones. Un mismo ecosistema.', 'Cuatro soluciones. Un mismo ecosistema.', 'Cinco soluciones. Un mismo ecosistema.'];
+  var CHECK = '<span class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>';
+
+  try {
+    var f = new Date().toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' });
+    $('fecha').textContent = 'Santa Fe · ' + f;
+  } catch(e) {}
+
+  function h(tag, cls, text){
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;   /* textContent: nunca interpreta HTML */
+    return n;
+  }
+  function esUrl(u){ return typeof u === 'string' && /^https?:\/\//i.test(u); }
+
+  var PLANES = {}, orden = [], current = null, shown = { impl: 0, mes: 0 };
+  var COM = null, COMSEL = { cm: false, cmv: false };
+  function comMes(){ return (COM && COM.cm && COMSEL.cm) ? (COM.cm.mes || 0) : 0; }
+
+  function tween(node, key, to){
+    var from = shown[key];
+    if (to === 0) { node.textContent = 'Sin costo'; shown[key] = 0; return; }
+    if (reduce || from === to) { node.textContent = fmt(to); shown[key] = to; return; }
+    var t0 = performance.now(), dur = 450;
+    (function step(now){
+      var p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      node.textContent = fmt(from + (to - from) * e);
+      if (p < 1) requestAnimationFrame(step); else shown[key] = to;
+    })(t0);
+  }
+
+  function updateWa(){
+    var p = PLANES[current];
+    var msg = 'Hola! Vi el presupuesto de iNGENIA para ' + cliente +
+              ' y me interesa la opción "' + p.nombre + '" (' + (p.impl ? fmt(p.impl) + ' de implementación + ' + fmt(p.mes) + ' por mes' : fmt(p.mes) + ' por mes, sin costo de implementación') + ').';
+    if (COM && COM.cm && COMSEL.cm) {
+      msg += ' Quiero sumar también ' + COM.cm.nombre + ' (' + fmt(COM.cm.mes) + ' por mes)';
+      if (COM.cmv && COMSEL.cmv) msg += ' y la sesión de fotos y videos (' + fmt(COM.cmv.extra) + ' por cada sesión)';
+      msg += '.';
+    }
+    msg += ' Quiero avanzar.';
+    document.querySelectorAll('[data-wa]').forEach(function(a){
+      a.href = 'https://wa.me/' + NUMS[a.getAttribute('data-wa')] + '?text=' + encodeURIComponent(msg);
+    });
+  }
+
+  function select(id){
+    current = id;
+    var p = PLANES[id];
+    document.querySelectorAll('.plan').forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-plan') === id ? 'true' : 'false');
+    });
+    $('t-name').textContent = p.nombre;
+    tween($('t-impl'), 'impl', p.impl);
+    tween($('t-mes'), 'mes', p.mes + comMes());
+    var incl = $('t-incl'); incl.textContent = '';
+    incl.appendChild(h('b', null, 'Incluye:')); incl.appendChild(document.createTextNode(' ' + p.incl));
+    var s = $('t-save');
+    if (p.eco && p.ahorroImpl > 0) {
+      s.textContent = '';
+      s.appendChild(h('b', null, 'Ahorrás ' + fmt(p.ahorroImpl)));
+      s.appendChild(document.createTextNode(' en la implementación y '));
+      s.appendChild(h('b', null, fmt(p.ahorroMes) + ' por mes'));
+      s.appendChild(document.createTextNode(' frente a contratar las soluciones por separado.'));
+      s.hidden = false;
+    } else { s.hidden = true; }
+    var tc = $('t-com');
+    if (COM && COM.cm && COMSEL.cm) {
+      tc.textContent = ''; tc.className = 't-lines';
+      var ln = function(cls, a, b2, strong){ var r = h('div', 't-line' + (cls ? ' ' + cls : '')); var x = h('span'); if (strong) x.appendChild(h('b', null, a)); else x.textContent = a; r.appendChild(x); r.appendChild(h('span', null, b2)); tc.appendChild(r); };
+      ln('', p.nombre, (p.impl ? fmt(p.impl) + ' + ' : '') + fmt(p.mes) + '/mes', true);
+      ln('', COM.cm.nombre, '+ ' + fmt(COM.cm.mes) + '/mes', true);
+      if (COM.cmv && COMSEL.cmv) ln('', COM.cmv.nombre, fmt(COM.cmv.extra) + ' por sesión', true);
+      if (COM.cmv && COMSEL.cmv) ln('sub', 'La sesión no está en el total mensual: se paga solo los meses en que la quieras.', '', false);
+      tc.hidden = false;
+    } else { tc.hidden = true; }
+    updateWa();
+  }
+
+  function pintarCom(){
+    var box = $('com'), g = $('com-grid');
+    if (!COM || !COM.cm) { box.hidden = true; g.textContent = ''; return; }
+    g.textContent = '';
+    var lista = [COM.cm]; if (COM.cmv) lista.push(COM.cmv);
+    g.className = 'com-grid' + (lista.length > 1 ? ' dos' : '');
+    lista.forEach(function(o){
+      var b = h('button', 'com-card'); b.type = 'button'; b.setAttribute('data-com', o.id);
+      var top = h('div', 'com-top'); top.appendChild(h('span', 'com-box'));
+      var tt = h('div'); tt.appendChild(h('span', 'com-name', o.nombre));
+      var pr = h('span', 'com-price', fmt(o.mes || o.extra)); pr.appendChild(h('small', null, o.mes ? ' por mes' : ' por cada sesión'));
+      tt.appendChild(pr); top.appendChild(tt); b.appendChild(top);
+      b.appendChild(h('p', 'com-nota', o.resumen));
+      b.appendChild(h('span', 'com-ask', 'Tocá para sumarlo'));
+      b.onclick = function(){
+        if (o.id === 'cmv' && !COMSEL.cm) return;
+        COMSEL[o.id] = !COMSEL[o.id];
+        if (o.id === 'cm' && !COMSEL.cm) COMSEL.cmv = false;
+        estadoCom(); select(current);
+      };
+      g.appendChild(b);
+    });
+    box.hidden = false; estadoCom();
+  }
+  function estadoCom(){
+    document.querySelectorAll('.com-card').forEach(function(b){
+      var id = b.getAttribute('data-com');
+      b.setAttribute('aria-pressed', COMSEL[id] ? 'true' : 'false');
+      var bloq = id === 'cmv' && !COMSEL.cm;
+      b.setAttribute('aria-disabled', bloq ? 'true' : 'false');
+      var ask = b.querySelector('.com-ask');
+      if (ask) ask.textContent = bloq ? 'Se puede sumar junto con el Community Management Básico' : 'Tocá para sumarlo';
+    });
+  }
+
+  function copiar(code, btn, msg){
+    var txt = code.textContent.trim();
+    var ok = function(){
+      btn.classList.add('is-done'); msg.textContent = 'Contraseña copiada.';
+      setTimeout(function(){ btn.classList.remove('is-done'); msg.textContent = ''; }, 2200);
+    };
+    var fb = function(){
+      var r = document.createRange(); r.selectNodeContents(code);
+      var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      try { document.execCommand('copy'); ok(); } catch(e) { msg.textContent = 'Mantené apretada la contraseña para copiarla.'; }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, fb); else fb();
+  }
+
+  function tarjeta(s, i){
+    var a = h('article', 'sol glass tilt-3d reveal');
+    var hd = h('div', 'sol-head');
+    hd.appendChild(h('span', 'sol-num', ('0' + (i + 1)).slice(-2)));
+    if (s.etiqueta) hd.appendChild(h('span', 'chip-et', s.etiqueta));
+    a.appendChild(hd);
+    a.appendChild(h('h3', null, s.nombre));
+    if (s.precios && s.precios.length) { var pb = h('div', 'sol-precio'); s.precios.forEach(function(x){ var pv = h('div', 'pv'); pv.appendChild(h('b', null, x.v)); pv.appendChild(h('span', null, x.l)); pb.appendChild(pv); }); a.appendChild(pb); }
+    a.appendChild(h('p', null, s.resumen));
+    if (s.items && s.items.length) {
+      a.appendChild(h('p', 'sub', s.subtitulo || 'Incluye'));
+      if (s.estilo === 'chips') {
+        var ul = h('ul', 'chips');
+        s.items.forEach(function(t){ ul.appendChild(h('li', null, t)); });
+        a.appendChild(ul);
+      } else {
+        var ul2 = h('ul', 'feature-list');
+        s.items.forEach(function(t){
+          var li = document.createElement('li');
+          li.innerHTML = CHECK;                       /* HTML fijo, sin datos */
+          li.appendChild(document.createTextNode(t));
+          ul2.appendChild(li);
+        });
+        a.appendChild(ul2);
+      }
+    }
+    if (s.destacado) { var av = h('div', 'sol-aviso'); av.appendChild(h('span', 'sol-aviso-t', 'Fotos y videos')); av.appendChild(h('span', 'sol-aviso-x', s.destacado)); a.appendChild(av); }
+    if (s.cierre) { var c = h('p', s.pie ? 'sol-pie' : null, s.cierre); c.style.marginTop = s.pie ? '1.4rem' : '1.2rem'; a.appendChild(c); }
+    var d = s.demo;
+    if (d && esUrl(d.url)) {
+      var box = h('div', 'sol-actions');
+      if (d.clave) {
+        box.appendChild(h('p', 'pass-label', 'Contraseña para ingresar'));
+        var pass = h('div', 'pass');
+        var code = h('code', null, d.clave);
+        var btn = h('button', 'copy-btn'); btn.type = 'button'; btn.setAttribute('aria-label', 'Copiar contraseña');
+        btn.innerHTML = '<svg class="i-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="i-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>';
+        var msg = h('p', 'pass-msg'); msg.setAttribute('role', 'status');
+        btn.addEventListener('click', function(){ copiar(code, btn, msg); });
+        pass.appendChild(code); pass.appendChild(btn);
+        box.appendChild(pass); box.appendChild(msg);
+      }
+      var link = h('a', 'btn', d.etiqueta || 'Ver la demo');
+      link.href = d.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      box.appendChild(link);
+      a.appendChild(box);
+    }
+    return a;
+  }
+
+  function plan(p, id){
+    var b = h('button', 'plan glass tilt-3d reveal' + (p.eco ? ' eco' : ''));
+    b.type = 'button'; b.setAttribute('data-plan', id); b.setAttribute('aria-pressed', 'false');
+    var top = h('span', 'plan-top');
+    var r = h('span', 'radio'); r.setAttribute('aria-hidden', 'true'); top.appendChild(r);
+    if (p.eco) top.appendChild(h('span', 'badge', 'Recomendado'));
+    b.appendChild(top);
+    b.appendChild(h('h3', null, p.nombre));
+    [['Implementación', p.impl], ['Mensual', p.mes]].forEach(function(x){
+      var row = h('span', 'row'); row.appendChild(h('span', null, x[0])); row.appendChild(h('strong', null, x[1] === 0 ? 'Sin costo' : fmt(x[1]))); b.appendChild(row);
+    });
+    b.addEventListener('click', function(){ select(id); });
+    return b;
+  }
+
+  function pintar(cfg){
+    var sv = (cfg.servicios || []).filter(function(s){ return s && s.nombre; });
+    if (!sv.length) throw new Error('sin servicios');
+    /* servicios opcionales (Community): también se describen como tarjetas, después de las del sistema */
+    var extra = [];
+    if (cfg.comunidad && cfg.comunidad.cm) {
+      ['cm', 'cmv'].forEach(function(k){
+        var o = cfg.comunidad[k]; if (!o) return;
+        extra.push({ id: k, nombre: o.nombre, resumen: o.resumen, precios: k === 'cm' ? [{ v: fmt(o.mes), l: 'por mes' }] : [{ v: fmt(o.extra), l: 'por cada sesión (solo los meses que la quieras)' }], subtitulo: k === 'cm' ? 'Qué incluye' : 'Qué sacamos',
+          items: o.items || [], destacado: o.destacado || '', cierre: o.nota || '', pie: k === 'cm' });
+      });
+    }
+    if (extra.length) {
+      sv = sv.map(function(s){ var c = Object.assign({}, s);
+        c.precios = s.impl ? [{ v: fmt(s.impl), l: 'implementación (pago único)' }, { v: fmt(s.mes), l: 'por mes' }] : [{ v: fmt(s.mes), l: 'por mes, sin costo de implementación' }];
+        return c; });
+    }
+    var todas = sv.concat(extra);
+    var grid = $('sol-grid'); grid.textContent = '';
+    todas.forEach(function(s, i){ grid.appendChild(tarjeta(s, i)); });
+    if (todas.length === 1) grid.className = 'sol-grid uno';
+    grid.hidden = false; $('estado').hidden = true;
+    $('sol-titulo').textContent = cfg.titulo || (extra.length ? 'Servicios y precios.' : NUMEROS[sv.length]) || (sv.length + ' soluciones. Un mismo ecosistema.');
+    if (cfg.subt) $('sol-sub').textContent = cfg.subt;
+    else if (extra.length) $('sol-sub').textContent = 'Cada servicio con su precio. Elegí los que quieras.';
+    else if (sv.length === 1) $('sol-sub').textContent = 'Pensada a medida para tu negocio.';
+
+    if (extra.length) {
+      /* modo tarjetas: cada servicio muestra su precio y el cliente elige y suma. Sin selector ni total. */
+      $('inversion').hidden = true;
+      $('nav-inv').hidden = true; $('hero-inv').hidden = true; $('hero-sol').textContent = 'Ver servicios y precios ↓';
+      var nota = $('sol-nota'); nota.textContent = '';
+      nota.appendChild(document.createTextNode('Elegí los servicios que te interesen y escribinos: lo armamos juntos.'));
+      var oldE = document.querySelector('.sol-eco'); if (oldE) oldE.remove();
+      var eco0 = cfg.planes ? null : cfg.ecosistema;
+      if (eco0 && sv.length > 1) {
+        var pe = h('p', 'sol-eco'); pe.appendChild(h('b', null, 'Contratando ' + sv.map(function(s){ return s.nombre; }).join(' y ') + ' juntos: '));
+        pe.appendChild(document.createTextNode(fmt(eco0.impl) + ' de implementación + ' + fmt(eco0.mes) + ' por mes (20% menos que por separado). El descuento no incluye el Community Management.'));
+        nota.parentNode.insertBefore(pe, nota);
+      }
+      $('sol-cierre').hidden = false;
+      var msg0 = 'Hola! Vi el presupuesto de iNGENIA para ' + cliente + ' y quiero avanzar. Los servicios que me interesan son: ';
+      document.querySelectorAll('[data-wa]').forEach(function(a){ a.href = 'https://wa.me/' + NUMS[a.getAttribute('data-wa')] + '?text=' + encodeURIComponent(msg0); });
+      return;
+    }
+    $('nav-inv').hidden = false; $('hero-inv').hidden = false; $('sol-cierre').hidden = true;
+
+    PLANES = {}; orden = [];
+    var pg = $('plan-grid'); pg.textContent = '';
+    if (cfg.planes && cfg.planes.length) {
+      /* plan cerrado (ej. Restó): las tarjetas son solo descriptivas y el precio es el del plan */
+      cfg.planes.forEach(function(p){
+        PLANES[p.id] = { nombre: p.nombre, impl: p.impl, mes: p.mes, incl: p.incl || '' };
+        orden.push(p.id);
+      });
+    } else sv.forEach(function(s){
+      PLANES[s.id] = { nombre: s.nombre, impl: s.impl, mes: s.mes, incl: s.incl || s.resumen };
+      orden.push(s.id);
+    });
+    var eco = cfg.planes ? null : cfg.ecosistema;
+    if (eco && sv.length > 1) {
+      PLANES.eco = { eco: true, nombre: eco.nombre || 'Ecosistema iNGENIA', impl: eco.impl, mes: eco.mes,
+        incl: eco.incl || (sv.map(function(s){ return s.nombre; }).join(', ') + ', conectados entre sí.'),
+        ahorroImpl: eco.ahorroImpl, ahorroMes: eco.ahorroMes };
+      orden.push('eco');
+    }
+    orden.forEach(function(id){ pg.appendChild(plan(PLANES[id], id)); });
+    pg.style.setProperty('--cols', Math.min(orden.length, 3));
+    pg.classList.toggle('uno', orden.length === 1);
+    pg.hidden = orden.length === 1;            /* una sola opción: no hay nada para elegir, queda solo el resumen */
+    $('inv-sub').textContent = cfg.invSub ? cfg.invSub : orden.length === 1 ? 'Esto es lo que incluye tu propuesta.' : PLANES.eco
+      ? 'Tocá una opción para ver cuánto sería. La más completa es el Ecosistema, con todo junto.'
+      : 'Tocá una opción para ver cuánto sería.';
+    COM = cfg.comunidad && cfg.comunidad.cm ? cfg.comunidad : null;
+    COMSEL.cm = !!(COM && COMSEL.cm); COMSEL.cmv = !!(COM && COM.cmv && COMSEL.cm && COMSEL.cmv);
+    pintarCom();
+    $('inversion').hidden = false;
+    shown = { impl: PLANES[orden[orden.length - 1]].impl, mes: PLANES[orden[orden.length - 1]].mes };
+    select(orden[orden.length - 1]);
+  }
+
+  function falla(){
+    var e = $('estado');
+    e.textContent = 'No pudimos cargar el presupuesto en este momento. Escribinos y te lo mandamos.';
+    var a = h('a', 'btn', 'WhatsApp con Fede'); a.href = 'https://wa.me/' + NUMS.fede; a.style.display = 'table'; a.style.margin = '1rem auto 0';
+    e.appendChild(a);
+  }
+
+  /* Mostrar al instante lo último que se vio (o la copia del archivo) y
+     actualizar apenas llega el dato fresco. Lo guardado nunca incluye la demo. */
+  var KEY = 'ingenia-cfg-' + FOLDER, pintado = null;
+  function sinDemo(c){
+    var k = JSON.parse(JSON.stringify(c));
+    (k.servicios || []).forEach(function(s){ delete s.demo; });
+    return k;
+  }
+  function mostrar(cfg){
+    var txt = JSON.stringify(cfg);
+    if (txt === pintado) return;
+    if (cfg && cfg.cliente) { cliente = String(cfg.cliente).slice(0, 80); $('cliente').textContent = cliente; document.title = 'Presupuesto de iNGENIA para ' + cliente; }
+    pintar(cfg);
+    pintado = txt;
+  }
+  var inicial = null;
+  try { var g = localStorage.getItem(KEY); if (g) inicial = JSON.parse(g); } catch (e) {}
+  if (!inicial) inicial = SNAP;
+  if (inicial && inicial.servicios) { try { mostrar(sinDemo(inicial)); } catch (e) { pintado = null; } }
+
+  var url = ENDPOINT + (ENDPOINT.indexOf('?') < 0 ? '?' : '&') + 'id=' + encodeURIComponent(FOLDER);
+  (window.__cfgP || fetch(url, { cache: 'no-store' }).then(function(r){ if (!r.ok) throw new Error('http'); return r.json(); }))
+    .then(function(cfg){
+      if (!cfg || cfg.error || !cfg.servicios) throw new Error('cfg');
+      mostrar(cfg);
+      try { localStorage.setItem(KEY, JSON.stringify(sinDemo(cfg))); } catch (e) {}
+    })
+    .catch(function(){ if (pintado === null) falla(); });
+})();
+</script>
+<script>
+/* Cambio de tema con revelado circular desde el botón (la misma animación de HOGAR).
+   Se engancha antes que site.js; si el navegador no soporta View Transitions, hace un fundido suave. */
+(function(){
+  var KEY = 'ingenia-theme', H = document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest && e.target.closest('[data-theme-toggle]');
+    if (!btn) return;
+    e.stopImmediatePropagation(); e.preventDefault();
+    var next = H.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    var apply = function(){
+      H.setAttribute('data-theme', next);
+      try { localStorage.setItem(KEY, next); } catch (x) {}
+      btn.classList.remove('swap'); void btn.offsetWidth; btn.classList.add('swap');
+    };
+    if (reduce) { apply(); return; }
+    if (document.startViewTransition) {
+      var r = btn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+      var rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      /* la franja de la hora/batería (iPhone) toma el fondo del documento: la dejamos en el color viejo hasta que el círculo la cubre */
+      H.style.backgroundColor = getComputedStyle(document.body).backgroundColor;
+      var cover = Math.min(1, Math.max(Math.hypot(x, y), Math.hypot(innerWidth - x, y)) / rad);
+      var bz = function(p){ var c = function(a, b, t){ return 3*a*t*(1-t)*(1-t) + 3*b*t*t*(1-t) + t*t*t; }, lo = 0, hi = 1, i, m; for (i = 0; i < 24; i++) { m = (lo + hi) / 2; if (c(.65, .35, m) < p) lo = m; else hi = m; } return c(0, 1, lo); };
+      var tc = 1, k; for (k = 0; k <= 100; k++) { if (bz(k / 100) >= cover) { tc = k / 100; break; } }
+      setTimeout(function(){ H.style.backgroundColor = ''; }, Math.round(650 * tc) + 40);
+      var vt = document.startViewTransition(apply);
+      vt.ready.then(function(){
+        H.animate({ clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + rad + 'px at ' + x + 'px ' + y + 'px)'] },
+          { duration: 650, easing: 'cubic-bezier(.65,0,.35,1)', pseudoElement: '::view-transition-new(root)' });
+      }).catch(function(){});
+    } else {
+      H.classList.add('theme-fade'); apply(); setTimeout(function(){ H.classList.remove('theme-fade'); }, 500);
+    }
+  }, true);
+})();
+</script>
+</body>
+</html>
